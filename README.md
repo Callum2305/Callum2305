@@ -7,8 +7,7 @@ I have an interest in all things cybersecurity related, and enjoy reading about 
 I am currently studying for an exam for the AWS Cloud Practitioner Certificate, and will then move on to the SECOPS Group Certified Network Pentester Course.
 
 I will be using this account to store my projects.
-As this is my personal account, all college projects will be added in one final complete version, as they are committed to a private student account, hence minimal commits on the repositories.
-I do most of my work on a separate, private student account. They are only uploaded here after grading, as they are to be kept in private repositories until then.
+
 
 ## Some Projects that can be found on my account are:
 - [A Port Scanning Tool written in Python.](https://github.com/Callum2305/Recon.py)
